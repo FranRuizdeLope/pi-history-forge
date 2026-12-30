@@ -25,7 +25,7 @@ core into `train.jsonl` / `val.jsonl`.
 
 ## Requirements
 
-Python **3.10+**, no third-party packages.
+Python **3.10+**, no third-party packages. This is not a Pi extension or package (no `pi install`): it is a standalone post-processing tool that reads Pi's session JSONL files.
 
 ## Usage
 
@@ -98,8 +98,8 @@ estimate and SHA-256 prefixes of the splits. `report.md` is a human summary.
 
 ## Notes and limitations
 
-- Heuristics are tuned for Spanish/English user messages (correction and acceptance markers);
-  extend the marker lists in `history_forge.py` for other languages.
+- Correction/acceptance marker lists are Spanish-first (a few English markers such as "ok" or
+  "error" are included); extend the lists in `history_forge.py` for other languages.
 - Reads Pi session JSONL as written by recent Pi versions. Claude Code transcripts are not
   parsed here.
 - Everything is read-only on the session files. The output files contain your conversations:

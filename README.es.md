@@ -25,7 +25,7 @@ convierte el núcleo fuerte en `train.jsonl` / `val.jsonl`.
 
 ## Requisitos
 
-Python **3.10+**, sin paquetes de terceros.
+Python **3.10+**, sin paquetes de terceros. No es una extensión ni un paquete de Pi (nada de `pi install`): es una herramienta independiente que post-procesa los JSONL de sesión de Pi.
 
 ## Uso
 
@@ -101,8 +101,8 @@ resumen legible.
 
 ## Notas y limitaciones
 
-- Las heurísticas están ajustadas para mensajes en español/inglés (marcadores de corrección y
-  aceptación); amplía las listas en `history_forge.py` para otros idiomas.
+- Los marcadores de corrección/aceptación son primero en español (hay algunos en inglés como "ok"
+  o "error"); amplía las listas en `history_forge.py` para otros idiomas.
 - Lee el JSONL de sesiones de Pi tal como lo escriben las versiones recientes. Los transcripts
   de Claude Code no se parsean aquí.
 - Todo es solo lectura sobre los ficheros de sesión. Los ficheros de salida contienen tus
