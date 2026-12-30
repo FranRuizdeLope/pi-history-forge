@@ -110,6 +110,15 @@ resumen legible.
 - Todo es solo lectura sobre los ficheros de sesión. Los ficheros de salida contienen tus
   conversaciones: el `.gitignore` evita subirlos a git y deberías tratarlos como datos privados.
 
+## Tests
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+La suite construye sesiones sintéticas de Pi y ejecuta ambos scripts; no hace falta ningún dato
+real. La CI lo ejecuta en cada push.
+
 ## Licencia
 
 MIT

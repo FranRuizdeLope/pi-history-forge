@@ -107,6 +107,15 @@ estimate and SHA-256 prefixes of the splits. `report.md` is a human summary.
 - Everything is read-only on the session files. The output files contain your conversations:
   `.gitignore` is set up to keep them out of git, and you should treat them as private data.
 
+## Tests
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+The suite builds synthetic Pi sessions and runs both scripts; no real data needed. CI runs it on
+push.
+
 ## License
 
 MIT
