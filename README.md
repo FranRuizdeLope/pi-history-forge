@@ -102,6 +102,8 @@ estimate and SHA-256 prefixes of the splits. `report.md` is a human summary.
   "error" are included); extend the lists in `history_forge.py` for other languages.
 - Reads Pi session JSONL as written by recent Pi versions. Claude Code transcripts are not
   parsed here.
+- The parser walks each session file linearly (entry order); it does not follow the `parentId`
+  tree to prune abandoned branches.
 - Everything is read-only on the session files. The output files contain your conversations:
   `.gitignore` is set up to keep them out of git, and you should treat them as private data.
 

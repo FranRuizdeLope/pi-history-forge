@@ -105,6 +105,8 @@ resumen legible.
   o "error"); amplía las listas en `history_forge.py` para otros idiomas.
 - Lee el JSONL de sesiones de Pi tal como lo escriben las versiones recientes. Los transcripts
   de Claude Code no se parsean aquí.
+- El parser recorre cada fichero de sesión en orden lineal; no sigue el árbol `parentId` para
+  podar ramas abandonadas.
 - Todo es solo lectura sobre los ficheros de sesión. Los ficheros de salida contienen tus
   conversaciones: el `.gitignore` evita subirlos a git y deberías tratarlos como datos privados.
 
