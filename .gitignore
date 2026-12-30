@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+forge-out/
+_out_test/
+history_inventory.jsonl
+history_inventory.json
